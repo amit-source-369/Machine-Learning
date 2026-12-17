@@ -1,0 +1,25 @@
+# Core data & scientific computing
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning & hyperparameter tuning
+scikit-learn
+joblib
+xgboost
+optuna
+hyperopt
+
+# NLP
+nltk
+
+# Web app demo (1_Basic_EDA/app.py)
+streamlit
+
+# Notebooks
+jupyterlab
+ipykernel
